@@ -1,2 +1,3 @@
 # workshop-club
 FUCK THIS DAY 
+BUT NEVER GIVE UP
