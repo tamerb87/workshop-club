@@ -1,0 +1,4 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px; background: #f6f7fb; color: #17314b; font: 18px/1.5 Arial, sans-serif; }
+main { width: 100%; max-width: 800px; margin: 0 auto; padding: 24px; background: white; border: 2px solid #7769d8; }
+h1 { color: #594db1; }
